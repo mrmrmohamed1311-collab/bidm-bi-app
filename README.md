@@ -2,7 +2,7 @@
 
 Interactive Streamlit + Plotly dashboard for Egypt retail sales (Jan 2025 – Jun 2026), built for BIDM Assignment 3.
 
-**Live app:** https://YOUR-APP-NAME.streamlit.app
+**Live app:** https://mernamohamed.streamlit.app/
 
 ![Dashboard screenshot](screenshot.png)
 
